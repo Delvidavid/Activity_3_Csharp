@@ -1,0 +1,14 @@
+/home/csharp/Escritorio/Sprint_1_Activity_3/bin/Debug/net8.0/Sprint_1_Activity_3
+/home/csharp/Escritorio/Sprint_1_Activity_3/bin/Debug/net8.0/Sprint_1_Activity_3.deps.json
+/home/csharp/Escritorio/Sprint_1_Activity_3/bin/Debug/net8.0/Sprint_1_Activity_3.runtimeconfig.json
+/home/csharp/Escritorio/Sprint_1_Activity_3/bin/Debug/net8.0/Sprint_1_Activity_3.dll
+/home/csharp/Escritorio/Sprint_1_Activity_3/bin/Debug/net8.0/Sprint_1_Activity_3.pdb
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/Sprint_1_Activity_3.GeneratedMSBuildEditorConfig.editorconfig
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/Sprint_1_Activity_3.AssemblyInfoInputs.cache
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/Sprint_1_Activity_3.AssemblyInfo.cs
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/Sprint_1_Activity_3.csproj.CoreCompileInputs.cache
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/Sprint_1_Activity_3.dll
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/refint/Sprint_1_Activity_3.dll
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/Sprint_1_Activity_3.pdb
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/Sprint_1_Activity_3.genruntimeconfig.cache
+/home/csharp/Escritorio/Sprint_1_Activity_3/obj/Debug/net8.0/ref/Sprint_1_Activity_3.dll
